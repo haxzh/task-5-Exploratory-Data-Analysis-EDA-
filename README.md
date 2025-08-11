@@ -29,9 +29,4 @@ Perform **Exploratory Data Analysis (EDA)** on the Titanic dataset to extract in
    - Higher survival rate in higher passenger classes
    - Age distribution shows majority between 20–40 years
 
-## 📄 How to Run
-1. Clone this repository:
-   ```bash
-   git clone <https://github.com/haxzh/task-5-Exploratory-Data-Analysis-EDA-.git
-   >
-   cd Task5
+
